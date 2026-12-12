@@ -19,9 +19,9 @@ def run(cmd):
     subprocess.run(cmd, check=True)
 
 
-def main(d):
+def main(d, cfgname="scenes.json"):
     lines = [l.strip() for l in open(f"{d}/script.txt", encoding="utf-8") if l.strip()]
-    cfg = json.load(open(f"{d}/scenes.json", encoding="utf-8"))
+    cfg = json.load(open(f"{d}/{cfgname}", encoding="utf-8"))
     words = [w for w in json.load(open(f"{d}/audio/words.json"))["words"]
              if w["type"] == "word" and not re.fullmatch(r"\[.*\]", w["text"])]
 
@@ -75,42 +75,46 @@ def main(d):
     run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", fc, "-map", "[out]",
          "-ar", "48000", "-c:a", "pcm_s16le", f"{d}/build_audio.wav"])
 
-    # --- scènes vidéo
-    scenes = cfg["scenes"]  # [{"img": "s01.png", "lines": [1]}, ...] lignes numérotées à partir de 1
-    clips = []
-    for j, sc in enumerate(scenes):
-        first = sc["lines"][0] - 1
-        start = segs[first]["t0"] if j > 0 else 0.0
-        if j + 1 < len(scenes):
-            end = segs[scenes[j + 1]["lines"][0] - 1]["t0"]
-        else:
-            end = total
-        dur = end - start
-        nf = max(1, round(dur * FPS))
-        mode = sc.get("move", ["in", "out", "left", "right", "up"][j % 5])
-        z0, z1 = (1.0, 1.12) if mode != "out" else (1.12, 1.0)
-        z = f"({z0}+({z1}-{z0})*on/{nf})"
-        if mode == "left":
-            x, y = f"(iw-iw/zoom)*(1-on/{nf})", "(ih-ih/zoom)/2"
-        elif mode == "right":
-            x, y = f"(iw-iw/zoom)*on/{nf}", "(ih-ih/zoom)/2"
-        elif mode == "up":
-            x, y = "(iw-iw/zoom)/2", f"(ih-ih/zoom)*(1-on/{nf})"
-        else:
-            x, y = "(iw-iw/zoom)/2", "(ih-ih/zoom)/2"
-        out = f"{d}/build_clip{j:02d}.mp4"
-        vf = (f"scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},"
-              f"zoompan=z='{z}':x='{x}':y='{y}':d={nf}:s={W}x{H}:fps={FPS},"
-              f"vignette=PI/5,fade=t=in:st=0:d=0.12,format=yuv420p")
-        run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", f"{d}/img/{sc['img']}",
-             "-vf", vf, "-frames:v", str(nf), "-c:v", "libx264", "-preset", "medium",
-             "-crf", "16", "-r", str(FPS), out])
-        clips.append(out)
-    with open(f"{d}/build_list.txt", "w") as f:
-        for c in clips:
-            f.write(f"file '{os.path.basename(c)}'\n")
-    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{d}/build_list.txt",
-         "-c", "copy", f"{d}/build_video.mp4"])
+    if "shots" in cfg:
+        import shots
+        shots.render(d, cfg, total, run)
+    else:
+        # --- scènes vidéo
+        scenes = cfg["scenes"]  # [{"img": "s01.png", "lines": [1]}, ...] lignes numérotées à partir de 1
+        clips = []
+        for j, sc in enumerate(scenes):
+            first = sc["lines"][0] - 1
+            start = segs[first]["t0"] if j > 0 else 0.0
+            if j + 1 < len(scenes):
+                end = segs[scenes[j + 1]["lines"][0] - 1]["t0"]
+            else:
+                end = total
+            dur = end - start
+            nf = max(1, round(dur * FPS))
+            mode = sc.get("move", ["in", "out", "left", "right", "up"][j % 5])
+            z0, z1 = (1.0, 1.12) if mode != "out" else (1.12, 1.0)
+            z = f"({z0}+({z1}-{z0})*on/{nf})"
+            if mode == "left":
+                x, y = f"(iw-iw/zoom)*(1-on/{nf})", "(ih-ih/zoom)/2"
+            elif mode == "right":
+                x, y = f"(iw-iw/zoom)*on/{nf}", "(ih-ih/zoom)/2"
+            elif mode == "up":
+                x, y = "(iw-iw/zoom)/2", f"(ih-ih/zoom)*(1-on/{nf})"
+            else:
+                x, y = "(iw-iw/zoom)/2", "(ih-ih/zoom)/2"
+            out = f"{d}/build_clip{j:02d}.mp4"
+            vf = (f"scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},"
+                  f"zoompan=z='{z}':x='{x}':y='{y}':d={nf}:s={W}x{H}:fps={FPS},"
+                  f"vignette=PI/5,fade=t=in:st=0:d=0.12,format=yuv420p")
+            run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", f"{d}/img/{sc['img']}",
+                 "-vf", vf, "-frames:v", str(nf), "-c:v", "libx264", "-preset", "medium",
+                 "-crf", "16", "-r", str(FPS), out])
+            clips.append(out)
+        with open(f"{d}/build_list.txt", "w") as f:
+            for c in clips:
+                f.write(f"file '{os.path.basename(c)}'\n")
+        run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{d}/build_list.txt",
+             "-c", "copy", f"{d}/build_video.mp4"])
 
     # --- sous-titres ASS (1 à 3 mots, style TikTok)
     chunks = []
@@ -148,7 +152,7 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: TT,Courier Prime,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,-1,0,0,0,100,100,-4,0,1,8,3,5,40,40,0,1
+Style: TT,Courier Prime,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,-1,0,0,0,100,100,-4,0,1,9,3,5,30,30,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -156,7 +160,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     open(f"{d}/subs.ass", "w", encoding="utf-8").write(ass)
 
     # --- assemblage final
-    out = f"{d}/final.mp4"
+    out = f"{d}/" + cfg.get("output", "final.mp4")
     run(["ffmpeg", "-y", "-v", "error", "-i", f"{d}/build_video.mp4", "-i", f"{d}/build_audio.wav",
          "-vf", f"ass={d}/subs.ass:fontsdir={FONT_DIR}", "-c:v", "libx264", "-preset", "slow",
          "-crf", "18", "-pix_fmt", "yuv420p", "-profile:v", "high", "-c:a", "aac", "-b:a", "192k",
@@ -168,4 +172,4 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 if __name__ == "__main__":
-    main(sys.argv[1].rstrip("/"))
+    main(sys.argv[1].rstrip("/"), *(sys.argv[2:3]))
