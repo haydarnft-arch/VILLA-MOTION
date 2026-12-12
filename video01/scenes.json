@@ -1,0 +1,24 @@
+{
+  "long_pause_before": [8, 15, 22, 24, 26],
+  "music_volume": 0.22,
+  "scenes": [
+    {"img": "s01.png", "lines": [1], "move": "in"},
+    {"img": "s02.png", "lines": [2, 3], "move": "out"},
+    {"img": "s03.png", "lines": [4, 5], "move": "in"},
+    {"img": "s04.png", "lines": [6], "move": "right"},
+    {"img": "s05.png", "lines": [7], "move": "in"},
+    {"img": "s06.png", "lines": [8], "move": "in"},
+    {"img": "s07.png", "lines": [9, 10], "move": "in"},
+    {"img": "s08.png", "lines": [11, 12, 13], "move": "up"},
+    {"img": "s09.png", "lines": [14], "move": "out"},
+    {"img": "s10.png", "lines": [15, 16], "move": "in"},
+    {"img": "s11.png", "lines": [17], "move": "in"},
+    {"img": "s12.png", "lines": [18], "move": "left"},
+    {"img": "s13.png", "lines": [19, 20], "move": "in"},
+    {"img": "s14.png", "lines": [21], "move": "in"},
+    {"img": "s16.png", "lines": [22], "move": "out"},
+    {"img": "s15.png", "lines": [23], "move": "in"},
+    {"img": "s01.png", "lines": [24], "move": "out"},
+    {"img": "s17.png", "lines": [25, 26], "move": "in"}
+  ]
+}

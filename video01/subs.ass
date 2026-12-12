@@ -1,0 +1,91 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TT,Courier Prime,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,-1,0,0,0,100,100,-4,0,1,8,3,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:00.51,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Au bout de
+Dialogue: 0,0:00:00.51,0:00:01.26,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}ma rue,
+Dialogue: 0,0:00:01.26,0:00:01.52,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}il y a
+Dialogue: 0,0:00:01.52,0:00:02.15,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}une vieille boîte
+Dialogue: 0,0:00:02.15,0:00:03.59,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}aux lettres jaune.
+Dialogue: 0,0:00:03.84,0:00:04.43,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Plus personne
+Dialogue: 0,0:00:04.43,0:00:05.79,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}ne l'utilise.
+Dialogue: 0,0:00:06.07,0:00:07.39,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Sauf moi.
+Dialogue: 0,0:00:07.81,0:00:08.52,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Depuis que Mamie
+Dialogue: 0,0:00:08.52,0:00:09.41,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}est partie,
+Dialogue: 0,0:00:09.41,0:00:10.43,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}je lui écris.
+Dialogue: 0,0:00:10.97,0:00:12.08,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Chaque dimanche.
+Dialogue: 0,0:00:12.62,0:00:13.25,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Je lui raconte
+Dialogue: 0,0:00:13.25,0:00:14.01,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}l'école,
+Dialogue: 0,0:00:14.01,0:00:14.85,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}le chat,
+Dialogue: 0,0:00:14.85,0:00:15.52,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}les crêpes ratées
+Dialogue: 0,0:00:15.52,0:00:16.33,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}de Papa.
+Dialogue: 0,0:00:17.21,0:00:17.88,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Maman dit que
+Dialogue: 0,0:00:17.88,0:00:18.45,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}les lettres ne
+Dialogue: 0,0:00:18.45,0:00:19.50,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}vont nulle part.
+Dialogue: 0,0:00:20.12,0:00:20.71,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Mais un lundi
+Dialogue: 0,0:00:20.71,0:00:21.43,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}matin,
+Dialogue: 0,0:00:21.43,0:00:21.85,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}il y avait
+Dialogue: 0,0:00:21.85,0:00:22.35,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}une enveloppe
+Dialogue: 0,0:00:22.35,0:00:23.50,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}sur le paillasson.
+Dialogue: 0,0:00:24.54,0:00:25.34,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Une écriture qui
+Dialogue: 0,0:00:25.34,0:00:26.49,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}tremblait.
+Dialogue: 0,0:00:26.89,0:00:28.21,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Mon petit Jules,
+Dialogue: 0,0:00:28.21,0:00:29.66,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}continue de m'écrire.
+Dialogue: 0,0:00:29.73,0:00:30.69,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Je lis tout.
+Dialogue: 0,0:00:31.37,0:00:32.73,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Alors j'ai continué.
+Dialogue: 0,0:00:33.27,0:00:34.20,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Chaque semaine,
+Dialogue: 0,0:00:34.20,0:00:35.06,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}une lettre.
+Dialogue: 0,0:00:35.34,0:00:36.27,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Chaque semaine,
+Dialogue: 0,0:00:36.27,0:00:37.29,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}une réponse.
+Dialogue: 0,0:00:37.66,0:00:38.94,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Pendant deux ans.
+Dialogue: 0,0:00:39.48,0:00:40.28,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Et puis,
+Dialogue: 0,0:00:40.28,0:00:41.58,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}un jour...
+Dialogue: 0,0:00:41.58,0:00:42.36,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}plus rien.
+Dialogue: 0,0:00:43.73,0:00:44.76,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}J'ai attendu.
+Dialogue: 0,0:00:44.91,0:00:46.05,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Une semaine.
+Dialogue: 0,0:00:46.05,0:00:46.86,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Un mois.
+Dialogue: 0,0:00:47.48,0:00:48.12,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Alors je suis
+Dialogue: 0,0:00:48.12,0:00:48.75,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}allé chez Monsieur
+Dialogue: 0,0:00:48.75,0:00:49.38,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Albert,
+Dialogue: 0,0:00:49.38,0:00:50.53,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}le vieux facteur.
+Dialogue: 0,0:00:51.07,0:00:51.74,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}La porte était
+Dialogue: 0,0:00:51.74,0:00:52.54,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}ouverte.
+Dialogue: 0,0:00:52.54,0:00:53.30,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}La maison était
+Dialogue: 0,0:00:53.30,0:00:54.53,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}vide.
+Dialogue: 0,0:00:54.57,0:00:55.37,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Sur la table,
+Dialogue: 0,0:00:55.37,0:00:55.87,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}il y avait
+Dialogue: 0,0:00:55.87,0:00:56.46,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}une pile de
+Dialogue: 0,0:00:56.46,0:00:57.53,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}lettres.
+Dialogue: 0,0:00:57.56,0:00:58.52,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Les miennes.
+Dialogue: 0,0:00:58.52,0:00:59.22,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Toutes.
+Dialogue: 0,0:00:59.22,0:01:00.05,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Ouvertes.
+Dialogue: 0,0:01:00.05,0:01:01.27,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Lues.
+Dialogue: 0,0:01:01.27,0:01:01.99,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Et une dernière
+Dialogue: 0,0:01:01.99,0:01:02.71,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}enveloppe,
+Dialogue: 0,0:01:02.71,0:01:03.52,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}à mon nom.
+Dialogue: 0,0:01:04.23,0:01:04.73,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Pardon,
+Dialogue: 0,0:01:04.73,0:01:05.66,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Jules.
+Dialogue: 0,0:01:05.66,0:01:06.19,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Ta mamie ne
+Dialogue: 0,0:01:06.19,0:01:06.75,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}pouvait plus te
+Dialogue: 0,0:01:06.75,0:01:07.59,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}répondre.
+Dialogue: 0,0:01:07.59,0:01:08.10,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Alors je l'ai
+Dialogue: 0,0:01:08.10,0:01:09.54,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}fait pour elle.
+Dialogue: 0,0:01:10.08,0:01:10.56,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Moi aussi,
+Dialogue: 0,0:01:10.56,0:01:11.09,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}j'avais besoin
+Dialogue: 0,0:01:11.09,0:01:11.68,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}de quelqu'un à
+Dialogue: 0,0:01:11.68,0:01:12.85,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}qui écrire.
+Dialogue: 0,0:01:13.49,0:01:14.17,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}La boîte jaune
+Dialogue: 0,0:01:14.17,0:01:15.53,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}est toujours là.
+Dialogue: 0,0:01:16.06,0:01:17.16,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Et chaque dimanche,
+Dialogue: 0,0:01:17.16,0:01:18.35,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}j'écris encore.
+Dialogue: 0,0:01:19.13,0:01:20.19,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}Mais maintenant...
+Dialogue: 0,0:01:20.19,0:01:20.91,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}j'écris à deux
+Dialogue: 0,0:01:20.91,0:01:22.02,TT,,0,0,0,,{\pos(540,1180)}{\fscx85\fscy85\t(0,90,\fscx100\fscy100)}personnes.
